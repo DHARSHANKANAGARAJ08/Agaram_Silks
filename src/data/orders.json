@@ -1,0 +1,71 @@
+[
+  {
+    "id": "AGR-492810",
+    "customerName": "Meenakshi Sundaram",
+    "whatsapp": "+91 98401 23456",
+    "email": "meenakshi.s@gmail.com",
+    "items": [
+      {
+        "name": "Swarna Mayil Kanchipuram",
+        "price": 135000,
+        "quantity": 1
+      }
+    ],
+    "total": 135000,
+    "status": "Completed",
+    "date": "2026-07-05T10:15:00.000Z"
+  },
+  {
+    "id": "AGR-193850",
+    "customerName": "Priya Rajesh",
+    "whatsapp": "+91 90802 05899",
+    "email": "priya.raj@yahoo.com",
+    "items": [
+      {
+        "name": "Vaikundam Temple Border",
+        "price": 88000,
+        "quantity": 1
+      },
+      {
+        "name": "Aradhana Pastel Rose",
+        "price": 78000,
+        "quantity": 1
+      }
+    ],
+    "total": 166000,
+    "status": "Shipped",
+    "date": "2026-07-02T14:30:00.000Z"
+  },
+  {
+    "id": "AGR-882741",
+    "customerName": "Dr. Ananya Nair",
+    "whatsapp": "+91 94440 98765",
+    "email": "ananya.nair@apollo.org",
+    "items": [
+      {
+        "name": "Rajkumari Crimson Bridal",
+        "price": 185000,
+        "quantity": 1
+      }
+    ],
+    "total": 185000,
+    "status": "Pending",
+    "date": "2026-07-06T08:24:00.000Z"
+  },
+  {
+    "id": "AGR-332904",
+    "customerName": "Srinivasan Iyer",
+    "whatsapp": "+91 90802 05899",
+    "email": "sri.iyer@gmail.com",
+    "items": [
+      {
+        "name": "Kalyani Mustard Ochre",
+        "price": 65000,
+        "quantity": 2
+      }
+    ],
+    "total": 130000,
+    "status": "Completed",
+    "date": "2026-06-25T11:45:00.000Z"
+  }
+]

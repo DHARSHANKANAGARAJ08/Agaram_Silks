@@ -1,0 +1,20 @@
+[
+  {
+    "id": "post-1",
+    "title": "Swarna Mayil Heritage Silk",
+    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop",
+    "description": "An heirloom masterwork in rich vermillion red, featuring pure gold zari threads intricately woven with peacock and chakra motifs."
+  },
+  {
+    "id": "post-2",
+    "title": "Golden Zari Loom Close-up",
+    "imageUrl": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop",
+    "description": "Hand-spooling genuine gold and silver gilt zari thread on premium high-twist mulberry silk warp."
+  },
+  {
+    "id": "post-3",
+    "title": "Vaikundam Forest Temple Saree",
+    "imageUrl": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=800&auto=format&fit=crop",
+    "description": "Deep forest green body with temple tower borders, handloomed over 110 hours by heritage weavers."
+  }
+]
